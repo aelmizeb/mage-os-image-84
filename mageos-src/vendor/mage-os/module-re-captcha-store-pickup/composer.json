@@ -1,0 +1,27 @@
+{
+  "name": "mage-os/module-re-captcha-store-pickup",
+  "description": "Google reCaptcha integration for Magento2 Inventory Store Pickup shipping form",
+  "require": {
+    "php": "~8.2.0||~8.3.0||~8.4.0",
+    "mage-os/framework": "1.3.0",
+    "mage-os/module-checkout": "1.3.0",
+    "mage-os/module-re-captcha-ui": "1.3.0"
+  },
+  "suggest": {
+    "mage-os/module-inventory-in-store-pickup-frontend": "1.3.0"
+  },
+  "type": "magento2-module",
+  "license": "OSL-3.0",
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "Magento\\ReCaptchaStorePickup\\": ""
+    }
+  },
+  "version": "1.3.0",
+  "replace": {
+    "magento/module-re-captcha-store-pickup": "1.0.4"
+  }
+}

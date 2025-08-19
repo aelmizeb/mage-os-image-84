@@ -1,0 +1,23 @@
+{
+  "name": "mage-os/module-re-captcha-migration",
+  "description": "Google reCAPTCHA config migration for Magento2",
+  "require": {
+    "php": "~8.2.0||~8.3.0||~8.4.0",
+    "mage-os/framework": "1.3.0",
+    "mage-os/module-config": "1.3.0"
+  },
+  "type": "magento2-module",
+  "license": "OSL-3.0",
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "Magento\\ReCaptchaMigration\\": ""
+    }
+  },
+  "version": "1.3.0",
+  "replace": {
+    "magento/module-re-captcha-migration": "1.1.5"
+  }
+}

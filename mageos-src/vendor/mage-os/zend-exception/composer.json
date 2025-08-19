@@ -1,0 +1,30 @@
+{
+  "name": "mage-os/zend-exception",
+  "description": "Zend Framework 1 Exception package",
+  "type": "library",
+  "keywords": [
+    "framework",
+    "zf1",
+    "zend",
+    "exception"
+  ],
+  "homepage": "http://framework.zend.com/",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": ">=7.0.0"
+  },
+  "replace": {
+    "magento/zend-exception": "1.16.1"
+  },
+  "autoload": {
+    "psr-0": {
+      "Zend_Exception": "library/"
+    }
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.16.x-dev"
+    }
+  },
+  "version": "1.3.0"
+}

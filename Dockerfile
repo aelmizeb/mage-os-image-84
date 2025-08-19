@@ -61,7 +61,7 @@ COPY ./php-fpm.conf /usr/local/etc/
 WORKDIR /var/www/html
 
 # Copy Mage-OS source code (instead of cloning from GitHub)
-COPY ./mageos/ /var/www/html/
+COPY ./mageos-src/ /var/www/html/
 
 # Install Magento/Mage-OS dependencies
 RUN composer install --no-dev --optimize-autoloader --no-interaction \
