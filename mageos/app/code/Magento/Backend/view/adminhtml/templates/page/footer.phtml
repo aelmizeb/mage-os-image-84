@@ -1,0 +1,16 @@
+<?php
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+use Magento\Backend\Block\Page\Footer;
+use Magento\Framework\Escaper;
+
+/** @var Escaper $escaper */
+/** @var Footer $block */
+?>
+<p class="magento-version">
+    <strong><?= $escaper->escapeHtml(__($block->getName())); ?></strong>
+    <?= $escaper->escapeHtml(__('ver. %1', $block->getMagentoVersion())); ?>
+</p>
